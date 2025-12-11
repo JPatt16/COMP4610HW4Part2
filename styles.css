@@ -1,0 +1,195 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #000;
+  background: #fff;
+  margin: 20px;
+}
+
+h1 {
+  color: #6b1a1a;
+  margin: 0 0 10px 0;
+  font-size: 1.4em;
+}
+
+#tabs {
+  margin-top: 10px;
+}
+
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+fieldset {
+  border: 1px solid #999;
+  padding: 10px 12px 12px;
+  background: #f8f8f8;
+  min-width: 320px;
+}
+
+legend {
+  padding: 0 6px;
+  font-style: italic;
+  color: #6b1a1a;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  margin: 6px 0;
+}
+
+label {
+  display: inline-block;
+  width: 180px;
+  margin-top: 4px;
+}
+
+.input-col {
+  display: flex;
+  flex-direction: column;
+}
+
+input[type="number"] {
+  width: 120px;
+  padding: 3px;
+  border: 1px solid #777;
+  background: #fff;
+}
+
+.slider {
+  width: 160px;
+  margin-top: 4px;
+}
+
+.err {
+  margin-left: 8px;
+  color: #b00020;
+  font-size: 0.9em;
+  min-width: 140px;
+}
+
+.actions {
+  margin-top: 8px;
+}
+
+button {
+  padding: 4px 10px;
+  border: 1px solid #777;
+  background: #e6e6e6;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dadada;
+}
+
+.messages {
+  margin-top: 8px;
+  min-height: 1.1em;
+}
+
+.table-scroll {
+  border: 1px solid #999;
+  padding: 6px;
+  background: #fff;
+  max-height: 70vh;
+  overflow: auto;
+}
+
+.prod-table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.prod-table th,
+.prod-table td {
+  border: 1px solid #777;
+  padding: 4px 6px;
+  text-align: right;
+  background: #fff;
+  color: #000;
+}
+
+.prod-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+  border-color: #555;
+}
+
+.prod-table .stub {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  border-color: #555;
+}
+
+.prod-table .corner {
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 4;
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  border-color: #555;
+}
+
+.prod-table tbody tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 1px, 1px);
+  white-space: nowrap;
+  border: 0;
+}
+
+#tabManagement {
+  margin-top: 16px;
+}
+
+#tabManagement h2 {
+  font-size: 1em;
+  margin: 0 0 6px 0;
+}
+
+#tabSelectionList {
+  margin-top: 6px;
+}
+
+.tab-select-item {
+  display: block;
+  font-size: 0.9em;
+}
+
+.tab-close {
+  margin-left: 4px;
+  cursor: pointer;
+  color: #b00020;
+}
+
+.site-footer {
+  margin-top: 16px;
+  font-size: 0.9em;
+  font-style: italic;
+  text-align: left;
+}

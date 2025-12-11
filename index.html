@@ -1,0 +1,96 @@
+<!--
+File: index.html
+GUI Assignment: Multiplication Table Generator With JQuery Validation and Dynamic Table Creation.
+Joshua Patterson, UMass Lowell Computer Science, joshua_patterson@student.uml.edu
+Copyright (c) 2025 by Joshua. All rights reserved.
+updated by JP on November 26, 2025 at 11:43 AM
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HW4 Part 2 — Dynamic Table with jQuery UI</title>
+  <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Sample Looks:</h1>
+
+  <div id="tabs">
+    <ul>
+      <li><a href="#tab-controls">Controls</a></li>
+    </ul>
+
+    <div id="tab-controls">
+      <div class="layout">
+        <section>
+          <fieldset>
+            <legend>Please enter the table ranges</legend>
+            <form id="table-form" novalidate>
+              <div class="row">
+                <label for="colStart">Minimum Column Value</label>
+                <div class="input-col">
+                  <input id="colStart" name="colStart" type="number" />
+                  <div id="slider-colStart" class="slider"></div>
+                </div>
+                <span class="err" id="err-colStart"></span>
+              </div>
+              <div class="row">
+                <label for="colEnd">Maximum Column Value</label>
+                <div class="input-col">
+                  <input id="colEnd" name="colEnd" type="number" />
+                  <div id="slider-colEnd" class="slider"></div>
+                </div>
+                <span class="err" id="err-colEnd"></span>
+              </div>
+              <div class="row">
+                <label for="rowStart">Minimum Row Value</label>
+                <div class="input-col">
+                  <input id="rowStart" name="rowStart" type="number" />
+                  <div id="slider-rowStart" class="slider"></div>
+                </div>
+                <span class="err" id="err-rowStart"></span>
+              </div>
+              <div class="row">
+                <label for="rowEnd">Maximum Row Value</label>
+                <div class="input-col">
+                  <input id="rowEnd" name="rowEnd" type="number" />
+                  <div id="slider-rowEnd" class="slider"></div>
+                </div>
+                <span class="err" id="err-rowEnd"></span>
+              </div>
+              <div class="actions">
+                <button type="submit">Save Table as New Tab</button>
+                <button type="button" id="resetBtn">Clear</button>
+              </div>
+              <div id="messages" class="messages" role="status" aria-live="polite"></div>
+            </form>
+          </fieldset>
+        </section>
+
+        <section class="table-scroll">
+          <table id="previewTable" class="prod-table" aria-describedby="previewCaption">
+            <caption id="previewCaption" class="sr-only">Live preview multiplication table.</caption>
+          </table>
+        </section>
+      </div>
+
+      <div id="tabManagement">
+        <h2>Saved Tables</h2>
+        <button type="button" id="deleteSelectedTabs">Delete Selected Tabs</button>
+        <div id="tabSelectionList"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    © <span id="year"></span> Joshua Patterson — COMP 4610 GUI I (HW4 Part 2).
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
